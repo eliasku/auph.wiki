@@ -1,0 +1,1 @@
+Set gain is allowed only for Bus or Voice objects.
